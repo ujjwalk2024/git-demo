@@ -9,4 +9,5 @@ def add(a, b):
     result = a + b
     
 def multiply(a,b):
+    print("inside multiply")
     return a*b
