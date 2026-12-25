@@ -7,6 +7,10 @@ def add(a, b):
     # b = int(input("enter your second no.")
 
     result = a + b
+    
+def multiply(a,b):
+    print("inside multiply")
+    return a*b
 
 def subtraction(a,b):
     return a -b 
