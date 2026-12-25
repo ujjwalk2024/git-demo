@@ -7,3 +7,6 @@ def add(a, b):
     # b = int(input("enter your second no.")
 
     result = a + b
+    
+def multiply(a,b):
+    return a*b
